@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Formspree Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Test Formspree Form</h1>
+    <p>Use this form to test your Formspree setup. Replace the form ID with your actual Formspree form ID.</p>
+    
+    <form action="https://formspree.io/f/YOUR_FORM_ID_HERE" method="POST">
+        <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="roomType">Room Type:</label>
+            <select id="roomType" name="roomType">
+                <option value="">Select room type</option>
+                <option value="single">Single Room (₹24,000/month)</option>
+                <option value="double">Double Sharing (₹12,000/month)</option>
+                <option value="both">Both options</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        
+        <button type="submit">Send Test Message</button>
+    </form>
+    
+    <div style="margin-top: 30px; padding: 15px; background-color: #f8f9fa; border-radius: 4px;">
+        <h3>Instructions:</h3>
+        <ol>
+            <li>Go to <a href="https://formspree.io" target="_blank">Formspree.io</a></li>
+            <li>Create a new form or check your existing forms</li>
+            <li>Copy the form ID from the URL (e.g., if URL is https://formspree.io/f/abc123, the form ID is abc123)</li>
+            <li>Replace "YOUR_FORM_ID_HERE" in the form action above</li>
+            <li>Test the form by submitting it</li>
+            <li>Once it works, update the form ID in your React app</li>
+        </ol>
+    </div>
+</body>
+</html>
